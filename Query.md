@@ -1,4 +1,4 @@
-Here is an example of how the data folder whould look like where for our example the `data` folder will be located in `/example/query`.
+Here is an example of how the data folder whould look like.
 
 > Note: The logs folder will be created automatically on first launch 
 
