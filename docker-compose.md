@@ -21,3 +21,9 @@ services:
     volumes:
       - /example/honeycomb/data:/app/data
 ```
+
+To deploy this stack use the command 
+```sh
+docker-compose up -d
+```
+> Note: If you get weir errors relating to docker and docker-compose when executing this command try running it as root by putting `sudo` in front of the command
