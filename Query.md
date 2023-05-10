@@ -38,3 +38,11 @@ Here is an example `query-options.json` and an explenation of what every variabl
 ```
 > Note: Make sure to set the seconds field to 59 since anything else causes extremely weird behaviour
 7. logLevel - String - Can be either `TRACE`,  `INFO`, `WARN` or `ERROR` 
+
+# Individual deployment with docker
+
+For the purpose of this demostration we will assume the `data` folder is located in `/example/query`. To run the app in docker just run the command bellow
+```sh
+sudo docker run -v /example/query/data:/app/data elduko1434/query:<VERSION>
+```
+Where `<VERSION>` is the version on docker hub you want to use. If you want to use a self built image just replace `elduko1434/query:<VERSION>` with the ID of the image you built.
