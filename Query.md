@@ -43,6 +43,6 @@ Here is an example `query-options.json` and an explenation of what every variabl
 
 For the purpose of this demostration we will assume the `data` folder is located in `/example/query`. To run the app in docker just run the command bellow
 ```sh
-sudo docker run -v /example/query/data:/app/data elduko1434/query:<VERSION>
+sudo docker run -d -v /example/query/data:/app/data --name=query elduko1434/query:<VERSION>
 ```
 Where `<VERSION>` is the version on docker hub you want to use. If you want to use a self built image just replace `elduko1434/query:<VERSION>` with the ID of the image you built.
