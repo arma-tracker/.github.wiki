@@ -32,6 +32,6 @@ Here is an example `honeycomb-options.json` and an explenation of what every var
 
 For the purpose of this demostration we will assume the `data` folder is located in `/example/honeycomb`. To run the app in docker just run the command bellow
 ```sh
-sudo docker run -p <PORT>:8080 -v /example/query/data:/app/data elduko1434/honeycomb:<VERSION>
+sudo docker run -d -p <PORT>:8080 -v /example/query/data:/app/data --name=honeycomb elduko1434/honeycomb:<VERSION>
 ```
 Where `<VERSION>` is the version on docker hub you want to use and `<PORT>` is the port on which you want the web interface. If you want to use a self built image just replace `elduko1434/honeycomb:<VERSION>` with the ID of the image you built.
