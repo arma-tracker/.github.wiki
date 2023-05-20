@@ -9,6 +9,8 @@ services:
     container_name: query
     image: elduko1434/query:<VERSION>
     restart: unless-stopped
+    environment:
+      TZ: "Europe/Sofia"
     volumes:
       - /example/query/data:/app/data
 
