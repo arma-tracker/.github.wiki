@@ -10,7 +10,7 @@ services:
     image: elduko1434/query:<VERSION>
     restart: unless-stopped
     environment:
-      TZ: "Europe/Sofia"
+      TZ: "Europe/Gay"
     volumes:
       - /example/query/data:/app/data
 
