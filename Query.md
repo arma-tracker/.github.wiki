@@ -30,7 +30,7 @@ Here is an example `query-options.json` and an explenation of what every variabl
                 ""
             ]
         }
-    ]
+    ],
     "logLevel": ""
 }
 ```
