@@ -19,7 +19,18 @@ Here is an example `query-options.json` and an explenation of what every variabl
     "databaseUsername": "",
     "databasePasswd": "",
     "cronTimezone": "",
-    "missionTimes": []
+    "missionTimes": [
+
+    ],
+    groups: [
+        {
+            "groupName": "",
+            "groupMembers": [
+                "",
+                ""
+            ]
+        }
+    ]
     "logLevel": ""
 }
 ```
@@ -37,7 +48,21 @@ Here is an example `query-options.json` and an explenation of what every variabl
 ]
 ```
 > Note: Make sure to set the seconds field to 59 since anything else causes extremely weird behaviour
-7. logLevel - String - Can be either `TRACE`,  `INFO`, `WARN` or `ERROR` 
+7. Groups - Array of groups - A group object contains a `groupName` which is of type string and is the name of the group which will be later displayed in honeycomb and an array of strings called `groupMembers` which contains the in game user names of the players in a given group/squad. Example:
+```json
+"groups": [
+     {
+            "groupName": "Echo squad",
+            "groupMembers": [
+            "Yo",
+            "Mama",
+            "Gay",
+            "ElDuko [TAS]"
+        ]            
+    }
+]
+```
+8. logLevel - String - Can be either `TRACE`,  `INFO`, `WARN` or `ERROR` 
 
 # Individual deployment with docker
 
