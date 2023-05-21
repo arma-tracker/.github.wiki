@@ -20,16 +20,15 @@ Here is an example `query-options.json` and an explenation of what every variabl
     "databasePasswd": "",
     "cronTimezone": "",
     "missionTimes": [
-
+        ""
     ],
-    groups: [
+    "groups": [
         {
             "groupName": "",
             "groupMembers": [
-                "",
                 ""
             ]
-        }
+        }   
     ],
     "logLevel": ""
 }
